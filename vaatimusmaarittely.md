@@ -205,7 +205,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Riskit  (Risks)
 
-* [Riskihallinta]
+* [Riskihallinta](riskit)
 
 ## Yleiset vaatimukset (Functional Requirements)
 
