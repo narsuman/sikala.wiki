@@ -73,6 +73,7 @@ Sidosryhmät (esimerkkejä)
 * SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
 * Bad Man, kiusantekijä
 * Snake Consulting Oy, kilpailija
+* [Asiakasprofiilin 1](profiili1) kannalta tämä ei toimi alkuunkaan!
 
 Tunnistetut asiakasprofiilit 
 
