@@ -6,6 +6,15 @@ Welcome to the sikala wiki!
 * [Tästä Lampaan luo](lammas)
 
 
+| eka | toka | kolmas |
+|:--:|:---:|:---:|
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
 * moim moimoimoimoim
 * moim moimoimoimoim
 * moim moimoimoimoim
