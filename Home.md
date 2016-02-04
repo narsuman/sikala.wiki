@@ -1,3 +1,4 @@
 Welcome to the sikala wiki!
 
-[Tästä vaatimusmäärittelyyn](vaatimusmaarittely)
+* [Vaatimusmaarittely](virallinen-vaatimusmaarittely)
+* [Tästä vanhaan vaatimusmäärittelyyn](vaatimusmaarittely)
