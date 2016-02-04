@@ -61,6 +61,7 @@ Sisällysluettelo ?
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
+![](https://www.lucidchart.com/publicSegments/view/a098ec14-8504-40cf-9a5c-245474bd8d27/image.png)
 
 ### Sidosryhmät (Stakeholders)
 
