@@ -1,14 +1,10 @@
 # Dokumentista
 
-Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
-
-tv:NarsuMan
 
 
+## PetCapsule-palvelun
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
-
-Dokumentin versionumero X.Y
+Dokumentin versionumero 0.1
 
 ### Materiaalin luokittelu
 
@@ -72,7 +68,7 @@ Sisällysluettelo ?
 Sidosryhmät (esimerkkejä)
 
 * [Linkki sidosryhmän omaan sivuun]()
-* Mungo consulting Oy, Palvelun tarjoaja
+* [Mungo consulting Oy, Palvelun tarjoaja](sidosryhma-mungo)
 * RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
 * RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
 * TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
