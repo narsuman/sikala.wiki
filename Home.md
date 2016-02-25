@@ -68,6 +68,7 @@ Sisällysluettelo ?
 Sidosryhmät (esimerkkejä)
 
 * [Linkki sidosryhmän omaan sivuun]()
+* [Sidosryhmä Lammas](lampaan-kotisivu)
 * [Mungo consulting Oy, Palvelun tarjoaja](sidosryhma-mungo)
 * RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
 * RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
