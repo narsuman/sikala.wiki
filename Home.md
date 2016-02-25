@@ -156,9 +156,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Tunnistut ominaisuudet
 
-[Etäruokinta](ominisuus-9)
-[Etäruokinta](ominisuus-1)
-[Etäruokinta](ominisuus-2)
+* [Etäruokinta](ominisuus-9)
+* [Häkkilukko](ominisuus-1)
+* [Videopuhelu](ominisuus-2)
 
 
   * Kuvaus
