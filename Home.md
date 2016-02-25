@@ -153,7 +153,12 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Tunnistut ominaisuudet
+
+[Etäruokinta](ominisuus-9)
+[Etäruokinta](ominisuus-1)
+[Etäruokinta](ominisuus-2)
+
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
