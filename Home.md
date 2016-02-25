@@ -156,38 +156,10 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Tunnistut ominaisuudet
 
-* [Etäruokinta](ominisuus 9)
-* [Häkkilukko](ominisuus 1)
-* [Videopuhelu](ominisuus 2)
+* [Etäruokinta](ominaisuus-9)
+* [Häkkilukko](ominaisuus-1)
+* [Videopuhelu](ominaisuus-2)
 
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 2
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 3
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 4
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
 
 ## Käyttötapaukset
 
